@@ -1,0 +1,10 @@
+/Build/
+/Release/
+.vs/
+bin/
+obj/
+*.exe
+*.pdb
+*.user
+*.suo
+.env
